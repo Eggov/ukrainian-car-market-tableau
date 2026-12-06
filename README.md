@@ -1,5 +1,7 @@
 # Ukrainian Car Market Analytics
 
+![Dashboard 1 — Ukrainian Car Market Analytics, 2023–2025](dashboard-1.png)
+
 An interactive Ukrainian–English Tableau dashboard for exploring vehicle registration records in Ukraine from 2023 through 2025. It brings regional patterns, registration trends, popular models, fuel types, model years, and import share into one view.
 
 ## How to explore the dashboard
